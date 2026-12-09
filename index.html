@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>روح و ياسو — Rouh &amp; Yaso</title>
+<meta name="description" content="سلسلة أمثال مصرية بشخصيتين متحركتين — Egyptian proverbs, two animated characters.">
+<style>
+  :root{ --bg:#0b0b0c; --ink:#f2ece1; --muted:#9b9488; --gold:#c8a24a; --line:#26241f; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic",serif;line-height:1.7}
+  .wrap{max-width:1040px;margin:0 auto;padding:48px 22px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:40px}
+  h1{font-size:clamp(32px,6vw,56px);margin:0;font-weight:700}
+  h1 .en{display:block;font-size:.42em;color:var(--gold);font-weight:400;margin-top:10px;letter-spacing:.04em}
+  .lede{color:var(--muted);margin:18px 0 0;max-width:60ch}
+  .grid{display:grid;gap:34px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  figure{margin:0}
+  video{width:100%;max-height:74vh;background:#000;border:1px solid var(--line);border-radius:14px;display:block}
+  figcaption{margin-top:12px}
+  .cap-t{display:block;font-size:1.06rem;font-weight:600}
+  .cap-m{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}
+  h2{font-size:.86rem;text-transform:uppercase;color:var(--gold);font-weight:600;margin:56px 0 14px}
+  h2.ar{text-transform:none;font-size:1.05rem}
+  ul.docs{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  ul.docs a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:block}
+  ul.docs a:hover{border-color:var(--gold)}
+  ul.docs small{color:var(--muted);display:block;margin-top:4px}
+  footer{margin-top:64px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:.86rem}
+  footer a{color:var(--gold);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>روح و ياسو<span class="en">ROUH &amp; YASO</span></h1>
+    <p class="lede">سلسلة أمثال مصرية بشخصيتين متحركتين. كل حلقة تاخد مثل شعبي، وروح تسأل ياسو السؤال اللي بيهدّه: المثل ده حقيقي ولا كلام ناس؟<br>
+    <span dir="ltr" style="display:inline-block;margin-top:8px">Egyptian proverbs, two animated characters. Every episode takes one popular proverb and asks whether it actually holds up.</span></p>
+  </header>
+
+  <div class="grid">
+    <figure>
+      <video controls playsinline preload="metadata" src="rouh-yaso-ep01.mp4"></video>
+      <figcaption>
+        <span class="cap-t">الحلقة ١ — «الباب اللي يجيلك منه الريح»</span>
+        <span class="cap-m">الحكم: نص نص · 43 ثانية · Episode 1, 43s</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" src="rouh-yaso-motion-v2.mp4"></video>
+      <figcaption>
+        <span class="cap-t">تجربة الحركة — Motion test v2</span>
+        <span class="cap-m">اختبار للحركة والتعبير · 12 ثانية · 12s</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <h2 class="ar">ملفات المشروع</h2>
+  <ul class="docs">
+    <li><a href="https://github.com/nexora-01-eg/rouh-yaso/blob/main/constitution.md">دستور الشخصيتين<small>شكل الحلقة، أصوات روح وياسو، وقواعد السلسلة — Constitution</small></a></li>
+    <li><a href="https://github.com/nexora-01-eg/rouh-yaso/blob/main/ep01-script.md">سكربت الحلقة الأولى<small>١٢ سطر: الخطّاف، الاعتراض، الدفاع، الحفر، الحكم، القفلة — Episode 1 script</small></a></li>
+  </ul>
+
+  <footer>
+    المشروع من إنتاج <a href="https://nexora-01-eg.github.io/">محمد صادق</a> · Built by Mohamed Sadek
+  </footer>
+</div>
+</body>
+</html>
